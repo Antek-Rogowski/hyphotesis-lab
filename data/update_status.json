@@ -1,61 +1,61 @@
 {
   "overall_status": "ok",
   "problems": [],
-  "latest_session": "2026-11-27",
-  "generated_at": "2026-11-28 14:26:58.535070",
+  "latest_session": "2026-11-30",
+  "generated_at": "2026-12-01 11:13:42.168696",
   "provider": "yfinance",
   "symbols": {
     "GLD": {
       "symbol": "GLD",
       "status": "ok",
-      "mode": "unchanged",
-      "written": false,
+      "mode": "incremental",
+      "written": true,
       "warnings": [],
       "partial_dropped": false,
       "rows_before": 2514,
-      "rows_after": 2514,
-      "new_rows": 0,
-      "first_date": "2016-11-28",
-      "last_date": "2026-11-27"
+      "rows_after": 2513,
+      "new_rows": 1,
+      "first_date": "2016-11-30",
+      "last_date": "2026-11-30"
     },
     "SLV": {
       "symbol": "SLV",
       "status": "ok",
-      "mode": "unchanged",
-      "written": false,
+      "mode": "incremental",
+      "written": true,
       "warnings": [],
       "partial_dropped": false,
       "rows_before": 2514,
-      "rows_after": 2514,
-      "new_rows": 0,
-      "first_date": "2016-11-28",
-      "last_date": "2026-11-27"
+      "rows_after": 2513,
+      "new_rows": 1,
+      "first_date": "2016-11-30",
+      "last_date": "2026-11-30"
     },
     "CPER": {
       "symbol": "CPER",
       "status": "ok",
-      "mode": "unchanged",
-      "written": false,
+      "mode": "incremental",
+      "written": true,
       "warnings": [],
       "partial_dropped": false,
       "rows_before": 2514,
-      "rows_after": 2514,
-      "new_rows": 0,
-      "first_date": "2016-11-28",
-      "last_date": "2026-11-27"
+      "rows_after": 2513,
+      "new_rows": 1,
+      "first_date": "2016-11-30",
+      "last_date": "2026-11-30"
     },
     "USO": {
       "symbol": "USO",
       "status": "ok",
-      "mode": "unchanged",
-      "written": false,
+      "mode": "incremental",
+      "written": true,
       "warnings": [],
       "partial_dropped": false,
       "rows_before": 2514,
-      "rows_after": 2514,
-      "new_rows": 0,
-      "first_date": "2016-11-28",
-      "last_date": "2026-11-27"
+      "rows_after": 2513,
+      "new_rows": 1,
+      "first_date": "2016-11-30",
+      "last_date": "2026-11-30"
     }
   }
 }
