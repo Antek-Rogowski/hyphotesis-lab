@@ -2,7 +2,7 @@
   "overall_status": "ok",
   "problems": [],
   "latest_session": "2026-12-03",
-  "generated_at": "2026-12-03 21:50:21.500086",
+  "generated_at": "2026-12-04 06:16:30.590670",
   "provider": "yfinance",
   "symbols": {
     "GLD": {
@@ -14,7 +14,7 @@
       "partial_dropped": false,
       "rows_before": 2513,
       "rows_after": 2513,
-      "new_rows": 1,
+      "new_rows": 0,
       "first_date": "2016-12-05",
       "last_date": "2026-12-03"
     },
@@ -27,7 +27,7 @@
       "partial_dropped": false,
       "rows_before": 2513,
       "rows_after": 2513,
-      "new_rows": 1,
+      "new_rows": 0,
       "first_date": "2016-12-05",
       "last_date": "2026-12-03"
     },
@@ -40,7 +40,7 @@
       "partial_dropped": false,
       "rows_before": 2513,
       "rows_after": 2513,
-      "new_rows": 1,
+      "new_rows": 0,
       "first_date": "2016-12-05",
       "last_date": "2026-12-03"
     },
@@ -53,7 +53,7 @@
       "partial_dropped": false,
       "rows_before": 2513,
       "rows_after": 2513,
-      "new_rows": 1,
+      "new_rows": 0,
       "first_date": "2016-12-05",
       "last_date": "2026-12-03"
     }
