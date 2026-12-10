@@ -1,8 +1,8 @@
 {
-  "overall_status": "ok",
+  "overall_status": "warn",
   "problems": [],
   "latest_session": "2026-12-09",
-  "generated_at": "2026-12-10 10:50:38.247298",
+  "generated_at": "2026-12-10 21:13:21.406551",
   "provider": "yfinance",
   "symbols": {
     "GLD": {
@@ -10,11 +10,13 @@
       "status": "ok",
       "mode": "incremental",
       "written": true,
-      "warnings": [],
-      "partial_dropped": false,
+      "warnings": [
+        "odrzucono niepełną bieżącą sesję"
+      ],
+      "partial_dropped": true,
       "rows_before": 2513,
       "rows_after": 2513,
-      "new_rows": 1,
+      "new_rows": 0,
       "first_date": "2016-12-09",
       "last_date": "2026-12-09"
     },
@@ -23,37 +25,43 @@
       "status": "ok",
       "mode": "incremental",
       "written": true,
-      "warnings": [],
-      "partial_dropped": false,
+      "warnings": [
+        "odrzucono niepełną bieżącą sesję"
+      ],
+      "partial_dropped": true,
       "rows_before": 2513,
       "rows_after": 2513,
-      "new_rows": 1,
+      "new_rows": 0,
       "first_date": "2016-12-09",
       "last_date": "2026-12-09"
     },
     "CPER": {
       "symbol": "CPER",
       "status": "ok",
-      "mode": "incremental",
-      "written": true,
-      "warnings": [],
-      "partial_dropped": false,
+      "mode": "unchanged",
+      "written": false,
+      "warnings": [
+        "odrzucono niepełną bieżącą sesję"
+      ],
+      "partial_dropped": true,
       "rows_before": 2513,
       "rows_after": 2513,
-      "new_rows": 1,
+      "new_rows": 0,
       "first_date": "2016-12-09",
       "last_date": "2026-12-09"
     },
     "USO": {
       "symbol": "USO",
       "status": "ok",
-      "mode": "incremental",
-      "written": true,
-      "warnings": [],
-      "partial_dropped": false,
+      "mode": "unchanged",
+      "written": false,
+      "warnings": [
+        "odrzucono niepełną bieżącą sesję"
+      ],
+      "partial_dropped": true,
       "rows_before": 2513,
       "rows_after": 2513,
-      "new_rows": 1,
+      "new_rows": 0,
       "first_date": "2016-12-09",
       "last_date": "2026-12-09"
     }
