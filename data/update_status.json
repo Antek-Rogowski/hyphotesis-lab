@@ -1,69 +1,61 @@
 {
-  "overall_status": "warn",
+  "overall_status": "ok",
   "problems": [],
-  "latest_session": "2026-12-08",
-  "generated_at": "2026-12-09 19:17:41.556847",
+  "latest_session": "2026-12-09",
+  "generated_at": "2026-12-10 10:50:38.247298",
   "provider": "yfinance",
   "symbols": {
     "GLD": {
       "symbol": "GLD",
       "status": "ok",
-      "mode": "unchanged",
-      "written": false,
-      "warnings": [
-        "odrzucono niepełną bieżącą sesję"
-      ],
-      "partial_dropped": true,
+      "mode": "incremental",
+      "written": true,
+      "warnings": [],
+      "partial_dropped": false,
       "rows_before": 2513,
       "rows_after": 2513,
-      "new_rows": 0,
-      "first_date": "2016-12-08",
-      "last_date": "2026-12-08"
+      "new_rows": 1,
+      "first_date": "2016-12-09",
+      "last_date": "2026-12-09"
     },
     "SLV": {
       "symbol": "SLV",
       "status": "ok",
-      "mode": "unchanged",
-      "written": false,
-      "warnings": [
-        "odrzucono niepełną bieżącą sesję"
-      ],
-      "partial_dropped": true,
+      "mode": "incremental",
+      "written": true,
+      "warnings": [],
+      "partial_dropped": false,
       "rows_before": 2513,
       "rows_after": 2513,
-      "new_rows": 0,
-      "first_date": "2016-12-08",
-      "last_date": "2026-12-08"
+      "new_rows": 1,
+      "first_date": "2016-12-09",
+      "last_date": "2026-12-09"
     },
     "CPER": {
       "symbol": "CPER",
       "status": "ok",
-      "mode": "unchanged",
-      "written": false,
-      "warnings": [
-        "odrzucono niepełną bieżącą sesję"
-      ],
-      "partial_dropped": true,
+      "mode": "incremental",
+      "written": true,
+      "warnings": [],
+      "partial_dropped": false,
       "rows_before": 2513,
       "rows_after": 2513,
-      "new_rows": 0,
-      "first_date": "2016-12-08",
-      "last_date": "2026-12-08"
+      "new_rows": 1,
+      "first_date": "2016-12-09",
+      "last_date": "2026-12-09"
     },
     "USO": {
       "symbol": "USO",
       "status": "ok",
-      "mode": "unchanged",
-      "written": false,
-      "warnings": [
-        "odrzucono niepełną bieżącą sesję"
-      ],
-      "partial_dropped": true,
+      "mode": "incremental",
+      "written": true,
+      "warnings": [],
+      "partial_dropped": false,
       "rows_before": 2513,
       "rows_after": 2513,
-      "new_rows": 0,
-      "first_date": "2016-12-08",
-      "last_date": "2026-12-08"
+      "new_rows": 1,
+      "first_date": "2016-12-09",
+      "last_date": "2026-12-09"
     }
   }
 }
