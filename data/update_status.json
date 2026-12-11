@@ -1,8 +1,8 @@
 {
   "overall_status": "ok",
   "problems": [],
-  "latest_session": "2026-12-10",
-  "generated_at": "2026-12-11 11:47:56.940177",
+  "latest_session": "2026-12-11",
+  "generated_at": "2026-12-11 22:17:02.604879",
   "provider": "yfinance",
   "symbols": {
     "GLD": {
@@ -13,10 +13,10 @@
       "warnings": [],
       "partial_dropped": false,
       "rows_before": 2513,
-      "rows_after": 2513,
+      "rows_after": 2514,
       "new_rows": 1,
       "first_date": "2016-12-12",
-      "last_date": "2026-12-10"
+      "last_date": "2026-12-11"
     },
     "SLV": {
       "symbol": "SLV",
@@ -26,10 +26,10 @@
       "warnings": [],
       "partial_dropped": false,
       "rows_before": 2513,
-      "rows_after": 2513,
+      "rows_after": 2514,
       "new_rows": 1,
       "first_date": "2016-12-12",
-      "last_date": "2026-12-10"
+      "last_date": "2026-12-11"
     },
     "CPER": {
       "symbol": "CPER",
@@ -39,10 +39,10 @@
       "warnings": [],
       "partial_dropped": false,
       "rows_before": 2513,
-      "rows_after": 2513,
+      "rows_after": 2514,
       "new_rows": 1,
       "first_date": "2016-12-12",
-      "last_date": "2026-12-10"
+      "last_date": "2026-12-11"
     },
     "USO": {
       "symbol": "USO",
@@ -52,10 +52,10 @@
       "warnings": [],
       "partial_dropped": false,
       "rows_before": 2513,
-      "rows_after": 2513,
+      "rows_after": 2514,
       "new_rows": 1,
       "first_date": "2016-12-12",
-      "last_date": "2026-12-10"
+      "last_date": "2026-12-11"
     }
   }
 }
