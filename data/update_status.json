@@ -1,61 +1,69 @@
 {
-  "overall_status": "ok",
+  "overall_status": "warn",
   "problems": [],
-  "latest_session": "2026-12-11",
-  "generated_at": "2026-12-12 20:58:20.657764",
+  "latest_session": "2026-12-14",
+  "generated_at": "2026-12-15 16:15:17.792912",
   "provider": "yfinance",
   "symbols": {
     "GLD": {
       "symbol": "GLD",
       "status": "ok",
-      "mode": "unchanged",
-      "written": false,
-      "warnings": [],
-      "partial_dropped": false,
+      "mode": "incremental",
+      "written": true,
+      "warnings": [
+        "odrzucono niepełną bieżącą sesję"
+      ],
+      "partial_dropped": true,
       "rows_before": 2514,
-      "rows_after": 2514,
-      "new_rows": 0,
-      "first_date": "2016-12-12",
-      "last_date": "2026-12-11"
+      "rows_after": 2513,
+      "new_rows": 1,
+      "first_date": "2016-12-14",
+      "last_date": "2026-12-14"
     },
     "SLV": {
       "symbol": "SLV",
       "status": "ok",
-      "mode": "unchanged",
-      "written": false,
-      "warnings": [],
-      "partial_dropped": false,
+      "mode": "incremental",
+      "written": true,
+      "warnings": [
+        "odrzucono niepełną bieżącą sesję"
+      ],
+      "partial_dropped": true,
       "rows_before": 2514,
-      "rows_after": 2514,
-      "new_rows": 0,
-      "first_date": "2016-12-12",
-      "last_date": "2026-12-11"
+      "rows_after": 2513,
+      "new_rows": 1,
+      "first_date": "2016-12-14",
+      "last_date": "2026-12-14"
     },
     "CPER": {
       "symbol": "CPER",
       "status": "ok",
-      "mode": "unchanged",
-      "written": false,
-      "warnings": [],
-      "partial_dropped": false,
+      "mode": "incremental",
+      "written": true,
+      "warnings": [
+        "odrzucono niepełną bieżącą sesję"
+      ],
+      "partial_dropped": true,
       "rows_before": 2514,
-      "rows_after": 2514,
-      "new_rows": 0,
-      "first_date": "2016-12-12",
-      "last_date": "2026-12-11"
+      "rows_after": 2513,
+      "new_rows": 1,
+      "first_date": "2016-12-14",
+      "last_date": "2026-12-14"
     },
     "USO": {
       "symbol": "USO",
       "status": "ok",
-      "mode": "unchanged",
-      "written": false,
-      "warnings": [],
-      "partial_dropped": false,
+      "mode": "incremental",
+      "written": true,
+      "warnings": [
+        "odrzucono niepełną bieżącą sesję"
+      ],
+      "partial_dropped": true,
       "rows_before": 2514,
-      "rows_after": 2514,
-      "new_rows": 0,
-      "first_date": "2016-12-12",
-      "last_date": "2026-12-11"
+      "rows_after": 2513,
+      "new_rows": 1,
+      "first_date": "2016-12-14",
+      "last_date": "2026-12-14"
     }
   }
 }
