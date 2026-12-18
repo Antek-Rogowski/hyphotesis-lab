@@ -1,46 +1,61 @@
 {
-  "overall_status": "fail",
-  "problems": [
-    "GLD: DataQualityError: puste ceny w 1 wierszach",
-    "SLV: DataQualityError: puste ceny w 1 wierszach",
-    "CPER: DataQualityError: puste ceny w 1 wierszach",
-    "USO: DataQualityError: puste ceny w 1 wierszach"
-  ],
-  "latest_session": null,
-  "generated_at": "2026-12-18 01:46:58.736551",
+  "overall_status": "ok",
+  "problems": [],
+  "latest_session": "2026-12-17",
+  "generated_at": "2026-12-18 11:32:49.173669",
   "provider": "yfinance",
   "symbols": {
     "GLD": {
       "symbol": "GLD",
-      "status": "fail",
-      "mode": null,
-      "written": false,
+      "status": "ok",
+      "mode": "incremental",
+      "written": true,
       "warnings": [],
-      "error": "DataQualityError: puste ceny w 1 wierszach"
+      "partial_dropped": false,
+      "rows_before": 2513,
+      "rows_after": 2513,
+      "new_rows": 1,
+      "first_date": "2016-12-19",
+      "last_date": "2026-12-17"
     },
     "SLV": {
       "symbol": "SLV",
-      "status": "fail",
-      "mode": null,
-      "written": false,
+      "status": "ok",
+      "mode": "incremental",
+      "written": true,
       "warnings": [],
-      "error": "DataQualityError: puste ceny w 1 wierszach"
+      "partial_dropped": false,
+      "rows_before": 2513,
+      "rows_after": 2513,
+      "new_rows": 1,
+      "first_date": "2016-12-19",
+      "last_date": "2026-12-17"
     },
     "CPER": {
       "symbol": "CPER",
-      "status": "fail",
-      "mode": null,
-      "written": false,
+      "status": "ok",
+      "mode": "incremental",
+      "written": true,
       "warnings": [],
-      "error": "DataQualityError: puste ceny w 1 wierszach"
+      "partial_dropped": false,
+      "rows_before": 2513,
+      "rows_after": 2513,
+      "new_rows": 1,
+      "first_date": "2016-12-19",
+      "last_date": "2026-12-17"
     },
     "USO": {
       "symbol": "USO",
-      "status": "fail",
-      "mode": null,
-      "written": false,
+      "status": "ok",
+      "mode": "incremental",
+      "written": true,
       "warnings": [],
-      "error": "DataQualityError: puste ceny w 1 wierszach"
+      "partial_dropped": false,
+      "rows_before": 2513,
+      "rows_after": 2513,
+      "new_rows": 1,
+      "first_date": "2016-12-19",
+      "last_date": "2026-12-17"
     }
   }
 }
