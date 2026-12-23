@@ -1,61 +1,46 @@
 {
-  "overall_status": "ok",
-  "problems": [],
-  "latest_session": "2026-12-21",
-  "generated_at": "2026-12-22 12:54:49.303242",
+  "overall_status": "fail",
+  "problems": [
+    "GLD: DataQualityError: puste ceny w 1 wierszach",
+    "SLV: DataQualityError: puste ceny w 1 wierszach",
+    "CPER: DataQualityError: puste ceny w 1 wierszach",
+    "USO: DataQualityError: puste ceny w 1 wierszach"
+  ],
+  "latest_session": null,
+  "generated_at": "2026-12-23 02:56:31.076199",
   "provider": "yfinance",
   "symbols": {
     "GLD": {
       "symbol": "GLD",
-      "status": "ok",
-      "mode": "unchanged",
+      "status": "fail",
+      "mode": null,
       "written": false,
       "warnings": [],
-      "partial_dropped": false,
-      "rows_before": 2513,
-      "rows_after": 2513,
-      "new_rows": 0,
-      "first_date": "2016-12-21",
-      "last_date": "2026-12-21"
+      "error": "DataQualityError: puste ceny w 1 wierszach"
     },
     "SLV": {
       "symbol": "SLV",
-      "status": "ok",
-      "mode": "unchanged",
+      "status": "fail",
+      "mode": null,
       "written": false,
       "warnings": [],
-      "partial_dropped": false,
-      "rows_before": 2513,
-      "rows_after": 2513,
-      "new_rows": 0,
-      "first_date": "2016-12-21",
-      "last_date": "2026-12-21"
+      "error": "DataQualityError: puste ceny w 1 wierszach"
     },
     "CPER": {
       "symbol": "CPER",
-      "status": "ok",
-      "mode": "unchanged",
+      "status": "fail",
+      "mode": null,
       "written": false,
       "warnings": [],
-      "partial_dropped": false,
-      "rows_before": 2513,
-      "rows_after": 2513,
-      "new_rows": 0,
-      "first_date": "2016-12-21",
-      "last_date": "2026-12-21"
+      "error": "DataQualityError: puste ceny w 1 wierszach"
     },
     "USO": {
       "symbol": "USO",
-      "status": "ok",
-      "mode": "unchanged",
+      "status": "fail",
+      "mode": null,
       "written": false,
       "warnings": [],
-      "partial_dropped": false,
-      "rows_before": 2513,
-      "rows_after": 2513,
-      "new_rows": 0,
-      "first_date": "2016-12-21",
-      "last_date": "2026-12-21"
+      "error": "DataQualityError: puste ceny w 1 wierszach"
     }
   }
 }
